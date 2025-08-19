@@ -1,0 +1,11 @@
+extends layout
+block content
+  h2 Register
+  form(action="/register" method="post")
+    label(for="name") Full Name
+    input#name(type="text" name="name" required)
+    label(for="email") Email
+    input#email(type="email" name="email" required)
+    label(for="password") Password
+    input#password(type="password" name="password" required)
+    button.btn(type="submit") Create Account

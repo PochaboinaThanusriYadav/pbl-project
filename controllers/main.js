@@ -1,0 +1,1 @@
+export const home = (req, res) => { res.render('index', { title: 'Scholarship Finder', pageHeader: { title: 'Find Scholarships. Apply Fast.', strapline: 'Smart filters • Deadline reminders • One place for all' } }); };

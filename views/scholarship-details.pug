@@ -1,0 +1,10 @@
+extends layout
+block content
+  .detail
+    h2= scholarship.name
+    p.lead= scholarship.eligibility
+    ul
+      li Provider: #{scholarship.provider}
+      li Amount: #{scholarship.amount}
+      li Deadline: #{scholarship.deadline}
+    a.btn(href=`/apply/${scholarship.id}`) Apply Now

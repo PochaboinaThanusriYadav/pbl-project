@@ -1,0 +1,24 @@
+doctype html
+html
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    title #{title} · Scholarship Finder
+    link(rel="stylesheet" href="/css/styles.css")
+  body
+    header.site-header
+      .container
+        a.logo(href="/") 🎓 Scholarship Finder
+        nav
+          a(href="/") Home
+          a(href="/scholarships") Scholarships
+          a(href="/apply/1") Apply
+          a(href="/about") About
+          a(href="/contact") Contact
+          a(href="/signin") Sign In
+    main.container
+      block content
+    footer.site-footer
+      .container
+        p © #{new Date().getFullYear()} Scholarship Finder · Team 19
+    script(src="/js/main.js")

@@ -1,0 +1,11 @@
+extends layout
+block content
+  h2 Apply for #{scholarship.name}
+  form(action=`/apply/${scholarship.id}` method="post" enctype="multipart/form-data")
+    label(for="name") Full Name
+    input#name(type="text" name="name" required)
+    label(for="email") Email
+    input#email(type="email" name="email" required)
+    label(for="docs") Documents
+    input#docs(type="file" name="docs" required)
+    button.btn(type="submit") Submit Application

@@ -1,0 +1,12 @@
+extends layout
+block content
+  h2 Available Scholarships
+  .grid
+    each s in scholarships
+      .card
+        .card-body
+          h3.card-title= s.name
+          p= s.eligibility
+          p.small Provider: #{s.provider} · Amount: #{s.amount}
+          p.small Deadline: #{s.deadline}
+          a.btn(href=`/scholarships/${s.id}`) View
